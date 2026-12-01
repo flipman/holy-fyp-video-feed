@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 46,
-  "generatedAt": "2026-11-15T15:15:49Z",
+  "revision": 47,
+  "generatedAt": "2026-12-01T18:13:53Z",
   "channels": [
     {
       "id": "UC5f7yO3WU_Ns0WDCQuP5bAw",
@@ -808,20 +808,20 @@
       "metadataFingerprint": "4719116fb6f1a8898a5ca0662a07ce09de0987a7e8dd3d186e24af34a61d1edd"
     },
     {
-      "id": "TmCY8tMfVOs",
-      "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Should Christians Be Pacifists? #Christians #Culture",
-      "originalTitle": "Should Christians Be Pacifists? #Christians #Culture",
-      "speaker": "Cross Examined speakers",
-      "channel": "Cross Examined",
-      "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 137,
-      "summary": "A short video published by Cross Examined.",
+      "id": "yZ-ChE3dBS8",
+      "channelID": "UCKr-liguaGWMf3f94eQXsug",
+      "title": "Stuart Knechtle | Does Everything Happen By Accident? | Give Me An Answer",
+      "originalTitle": "Stuart Knechtle | Does Everything Happen By Accident? | Give Me An Answer",
+      "speaker": "Cliffe and Stuart Knechtle",
+      "channel": "Give Me An Answer with Stuart & Cliffe Knechtle",
+      "channelURL": "https://www.youtube.com/channel/UCKr-liguaGWMf3f94eQXsug",
+      "durationSeconds": 60,
+      "summary": "A short video published by Give Me An Answer with Stuart & Cliffe Knechtle.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-14T16:00:36Z",
-      "metadataFingerprint": "9ce7a5b02338cf95b770c1f6c99bca9d7e4a241cab7f40c96a27b64380126807"
+      "publishedAt": "2026-09-27T18:02:02Z",
+      "metadataFingerprint": "68d139410653447d961cd46e629c935ce0954b2b22485095eca45b279d19e59c"
     },
     {
       "id": "xuTAJoER0G8",
@@ -840,20 +840,20 @@
       "metadataFingerprint": "67989a9ae12269804322a246600e5896ec9e6530046a8681d1b95a20e11f08da"
     },
     {
-      "id": "4JHwX4WgAJc",
-      "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Why Did God Choose Israel? #God #Bible",
-      "originalTitle": "Why Did God Choose Israel? #God #Bible",
-      "speaker": "Cross Examined speakers",
-      "channel": "Cross Examined",
-      "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 132,
-      "summary": "A short video published by Cross Examined.",
+      "id": "XKOBGVxJUio",
+      "channelID": "UCKr-liguaGWMf3f94eQXsug",
+      "title": "Stuart Knechtle - Maryland | Can We Write The Bible Better Than God's Apostles? | Give Me An Answer",
+      "originalTitle": "Stuart Knechtle - Maryland | Can We Write The Bible Better Than God's Apostles? | Give Me An Answer",
+      "speaker": "Cliffe and Stuart Knechtle",
+      "channel": "Give Me An Answer with Stuart & Cliffe Knechtle",
+      "channelURL": "https://www.youtube.com/channel/UCKr-liguaGWMf3f94eQXsug",
+      "durationSeconds": 69,
+      "summary": "A short video published by Give Me An Answer with Stuart & Cliffe Knechtle.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-12T19:00:28Z",
-      "metadataFingerprint": "21b0443560d26c8b526540aaf41e25fd4c2675c7b4b8620be68e2d6477da5345"
+      "publishedAt": "2026-09-25T12:00:35Z",
+      "metadataFingerprint": "5fa14f308a7229d7df6a4ac09f717ed1f3bc0b2d81ad7474e2e8d642303631b3"
     },
     {
       "id": "WplgGbi3Mjs",
@@ -872,20 +872,20 @@
       "metadataFingerprint": "5ab44d030a22721f4afb86bddb49fb1efa41ff2f3e1b8a85c7ba60fedaed30a4"
     },
     {
-      "id": "IBydtYn3Vg8",
-      "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "What About the Passion Translation?",
-      "originalTitle": "What About the Passion Translation?",
-      "speaker": "Cross Examined speakers",
-      "channel": "Cross Examined",
-      "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 128,
-      "summary": "A short video published by Cross Examined.",
+      "id": "0RzvYyIf4b4",
+      "channelID": "UCKr-liguaGWMf3f94eQXsug",
+      "title": "Stuart Knechtle | Student Assumes Randomness | Give Me An Answer",
+      "originalTitle": "Stuart Knechtle | Student Assumes Randomness | Give Me An Answer",
+      "speaker": "Cliffe and Stuart Knechtle",
+      "channel": "Give Me An Answer with Stuart & Cliffe Knechtle",
+      "channelURL": "https://www.youtube.com/channel/UCKr-liguaGWMf3f94eQXsug",
+      "durationSeconds": 103,
+      "summary": "A short video published by Give Me An Answer with Stuart & Cliffe Knechtle.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-12T16:00:08Z",
-      "metadataFingerprint": "194d22eda1e36eb8512b9630143b6c7d3b3bb050d47ead57d5da9a15282a36ce"
+      "publishedAt": "2026-09-24T17:47:41Z",
+      "metadataFingerprint": "883ad4951b3a6584dd024b573bf7dd21637341d2e92dd4feb5cf3a7959ecc51d"
     },
     {
       "id": "Z1bJKrvC1Ew",
@@ -904,20 +904,20 @@
       "metadataFingerprint": "6020192760ba51e2e1a95206b8eff86f755070b9af5ef13d49666978c4d4db8e"
     },
     {
-      "id": "avlG7cF2WOA",
+      "id": "TmCY8tMfVOs",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "What REALLY Happened at Jericho?",
-      "originalTitle": "What REALLY Happened at Jericho?",
+      "title": "Should Christians Be Pacifists? #Christians #Culture",
+      "originalTitle": "Should Christians Be Pacifists? #Christians #Culture",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 134,
+      "durationSeconds": 137,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-11T16:00:34Z",
-      "metadataFingerprint": "b049a829f1312c7ad37abe635fa8dc0dff20bafec6370a4af1a40efc100e6f2e"
+      "publishedAt": "2026-11-14T16:00:36Z",
+      "metadataFingerprint": "9ce7a5b02338cf95b770c1f6c99bca9d7e4a241cab7f40c96a27b64380126807"
     },
     {
       "id": "miezWfrt9r8",
@@ -936,20 +936,20 @@
       "metadataFingerprint": "208ad8c6300c7c6150417b879ed22d5b8f15c128e1d43cbaeef0386778507125"
     },
     {
-      "id": "sH0pli0fr3g",
+      "id": "4JHwX4WgAJc",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Marriage in Heaven?",
-      "originalTitle": "Marriage in Heaven?",
+      "title": "Why Did God Choose Israel? #God #Bible",
+      "originalTitle": "Why Did God Choose Israel? #God #Bible",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 113,
+      "durationSeconds": 132,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-08T16:00:12Z",
-      "metadataFingerprint": "8692fce78b27f13bc4de79d7fd19e39b1bae8b84ccde0fe50c8afeec0985e330"
+      "publishedAt": "2026-11-12T19:00:28Z",
+      "metadataFingerprint": "21b0443560d26c8b526540aaf41e25fd4c2675c7b4b8620be68e2d6477da5345"
     },
     {
       "id": "i_Jt8-eeE6I",
@@ -968,20 +968,20 @@
       "metadataFingerprint": "9432eb83ca8449e35c80b3b81e4400e775973e46a0fa80aae8d005ac2fa88eda"
     },
     {
-      "id": "F9ciJyrYw6g",
+      "id": "IBydtYn3Vg8",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "EVERYONE Believes In at Least ONE Miracle #podcast",
-      "originalTitle": "EVERYONE Believes In at Least ONE Miracle #podcast",
+      "title": "What About the Passion Translation?",
+      "originalTitle": "What About the Passion Translation?",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 58,
+      "durationSeconds": 128,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-06T23:20:28Z",
-      "metadataFingerprint": "fdad0d067d0cccc02394d0a3370ee53c952e459efdb38732f380afb69f786a79"
+      "publishedAt": "2026-11-12T16:00:08Z",
+      "metadataFingerprint": "194d22eda1e36eb8512b9630143b6c7d3b3bb050d47ead57d5da9a15282a36ce"
     },
     {
       "id": "5SyfBevh9S0",
@@ -1000,20 +1000,20 @@
       "metadataFingerprint": "110225e65b7b98ff879ba45e0ae18282a086f4fe1d544990b46b8290a6781b08"
     },
     {
-      "id": "DesCpMxY7C0",
+      "id": "avlG7cF2WOA",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "The Challenge of Witnessing to Mormons",
-      "originalTitle": "The Challenge of Witnessing to Mormons",
+      "title": "What REALLY Happened at Jericho?",
+      "originalTitle": "What REALLY Happened at Jericho?",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 179,
+      "durationSeconds": 134,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-06T16:00:20Z",
-      "metadataFingerprint": "5e62774c3b2e88ba55a2ba80c3d33a9dd796c70ebeab322ff0f58dbadf68e8cc"
+      "publishedAt": "2026-11-11T16:00:34Z",
+      "metadataFingerprint": "b049a829f1312c7ad37abe635fa8dc0dff20bafec6370a4af1a40efc100e6f2e"
     },
     {
       "id": "CRpZuDjeoDk",
@@ -1032,20 +1032,20 @@
       "metadataFingerprint": "ad82daec7f7765383d168ed978609e5f72172db3bef0bda8abfb986202c4b77c"
     },
     {
-      "id": "-T0gEwbg5FU",
+      "id": "sH0pli0fr3g",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Can You Actually SHOW Christianity Is True?",
-      "originalTitle": "Can You Actually SHOW Christianity Is True?",
+      "title": "Marriage in Heaven?",
+      "originalTitle": "Marriage in Heaven?",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 99,
+      "durationSeconds": 113,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-05T23:26:27Z",
-      "metadataFingerprint": "8f702ab158c74a6103acab18bda62bd7501b1ba3ca8b60a5c5691e77f83fd1fb"
+      "publishedAt": "2026-11-08T16:00:12Z",
+      "metadataFingerprint": "8692fce78b27f13bc4de79d7fd19e39b1bae8b84ccde0fe50c8afeec0985e330"
     },
     {
       "id": "aUYDRz-Xjjc",
@@ -1064,20 +1064,20 @@
       "metadataFingerprint": "11dd57d855ba5054b7bb06a3a719e814669990c35b1540af12c58dc7350c0574"
     },
     {
-      "id": "Bue-UrLH-O4",
+      "id": "F9ciJyrYw6g",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Is the Exodus Story Made Up?",
-      "originalTitle": "Is the Exodus Story Made Up?",
+      "title": "EVERYONE Believes In at Least ONE Miracle #podcast",
+      "originalTitle": "EVERYONE Believes In at Least ONE Miracle #podcast",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 173,
+      "durationSeconds": 58,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-30T18:00:35Z",
-      "metadataFingerprint": "f984a926ed3fdd216c5b8bbc6d40616cc1f64616105c0fd59981b5b369d54842"
+      "publishedAt": "2026-11-06T23:20:28Z",
+      "metadataFingerprint": "fdad0d067d0cccc02394d0a3370ee53c952e459efdb38732f380afb69f786a79"
     },
     {
       "id": "O-KjrF3jdko",
@@ -1096,20 +1096,20 @@
       "metadataFingerprint": "7a256c191bdd93e577fca48971c3dfde001ea8fde5b0ae48da04af9c3154cd11"
     },
     {
-      "id": "LY1AFXKWWDM",
+      "id": "DesCpMxY7C0",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Is Lying ALWAYS a Sin? #ChristianLiving",
-      "originalTitle": "Is Lying ALWAYS a Sin? #ChristianLiving",
+      "title": "The Challenge of Witnessing to Mormons",
+      "originalTitle": "The Challenge of Witnessing to Mormons",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 102,
+      "durationSeconds": 179,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-30T15:00:15Z",
-      "metadataFingerprint": "e2b449581512b1fb9aba2250b33e17ee8e8f27da63244b5faf0065e0a08ebdff"
+      "publishedAt": "2026-11-06T16:00:20Z",
+      "metadataFingerprint": "5e62774c3b2e88ba55a2ba80c3d33a9dd796c70ebeab322ff0f58dbadf68e8cc"
     },
     {
       "id": "_SqDpJlBbF8",
@@ -1128,20 +1128,20 @@
       "metadataFingerprint": "08fcb85d551eb1aed21111e457fc87368f54c3031a8a71220ba6416e70fad187"
     },
     {
-      "id": "gvlDiPEWtUY",
+      "id": "-T0gEwbg5FU",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Does God Still Speak to Us Today? with @STRvideos",
-      "originalTitle": "Does God Still Speak to Us Today? with @STRvideos",
+      "title": "Can You Actually SHOW Christianity Is True?",
+      "originalTitle": "Can You Actually SHOW Christianity Is True?",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 135,
+      "durationSeconds": 99,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-29T15:00:13Z",
-      "metadataFingerprint": "20ed55e32d420107911f39041b97ac7a875c2caec4b3ec860fc32d5520a6eb5d"
+      "publishedAt": "2026-11-05T23:26:27Z",
+      "metadataFingerprint": "8f702ab158c74a6103acab18bda62bd7501b1ba3ca8b60a5c5691e77f83fd1fb"
     },
     {
       "id": "qXvlXyLOVyg",
@@ -1160,20 +1160,20 @@
       "metadataFingerprint": "b3824301c2ab99c37569dc4a41077bfc0086f48f69b40dcbc21d01cb85b03270"
     },
     {
-      "id": "S8t4mMTYiYI",
+      "id": "Bue-UrLH-O4",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Heaven or Hell: Is It Really God's Decision? #Theology",
-      "originalTitle": "Heaven or Hell: Is It Really God's Decision? #Theology",
+      "title": "Is the Exodus Story Made Up?",
+      "originalTitle": "Is the Exodus Story Made Up?",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 91,
+      "durationSeconds": 173,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-28T15:00:40Z",
-      "metadataFingerprint": "7263a77f724d6d718f4d275b808183a28ade0395689d565a18380d26fcb6100b"
+      "publishedAt": "2026-10-30T18:00:35Z",
+      "metadataFingerprint": "f984a926ed3fdd216c5b8bbc6d40616cc1f64616105c0fd59981b5b369d54842"
     },
     {
       "id": "aWwIlVdtGvM",
@@ -1192,20 +1192,20 @@
       "metadataFingerprint": "84ede0ca70010802d7bfb58da40734b2bad3f9fae3e9c5f1bd16c056b207b71f"
     },
     {
-      "id": "pDXTK0ffEQ8",
+      "id": "LY1AFXKWWDM",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "What Does It Mean to Be FREE in Christ? with @thebeatagp",
-      "originalTitle": "What Does It Mean to Be FREE in Christ? with @thebeatagp",
+      "title": "Is Lying ALWAYS a Sin? #ChristianLiving",
+      "originalTitle": "Is Lying ALWAYS a Sin? #ChristianLiving",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 69,
+      "durationSeconds": 102,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-27T15:00:04Z",
-      "metadataFingerprint": "f34793cdc918c949c1db9d0af4eeff00e06b4b0a34ac94f556bf5fe47c9a63e7"
+      "publishedAt": "2026-10-30T15:00:15Z",
+      "metadataFingerprint": "e2b449581512b1fb9aba2250b33e17ee8e8f27da63244b5faf0065e0a08ebdff"
     },
     {
       "id": "cAvvShOeFE0",
@@ -1224,20 +1224,20 @@
       "metadataFingerprint": "83f4e2040814935cce4554db9527e8fcbca6fde8c56781b8314d1ce6ab7395d2"
     },
     {
-      "id": "-jXvSKwiqBY",
+      "id": "gvlDiPEWtUY",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Why Is the Bible Silent About Dinosaurs? #Theology",
-      "originalTitle": "Why Is the Bible Silent About Dinosaurs? #Theology",
+      "title": "Does God Still Speak to Us Today? with @STRvideos",
+      "originalTitle": "Does God Still Speak to Us Today? with @STRvideos",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 121,
+      "durationSeconds": 135,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-26T15:00:15Z",
-      "metadataFingerprint": "f6b449491c4a4f85aed1a7dce15a05c73cfbde683076b8dfc13e15fdd2c4e0a7"
+      "publishedAt": "2026-10-29T15:00:13Z",
+      "metadataFingerprint": "20ed55e32d420107911f39041b97ac7a875c2caec4b3ec860fc32d5520a6eb5d"
     },
     {
       "id": "s6v1G9N_ppY",
@@ -1256,20 +1256,20 @@
       "metadataFingerprint": "dcbd9c62d086ce1664ffd7cde14ab50bb04078866c06bc7e32bbf67edbf5ea86"
     },
     {
-      "id": "xAQL-rjIboA",
+      "id": "S8t4mMTYiYI",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Is Capitalism Unchristian? @TheHeritageFoundation",
-      "originalTitle": "Is Capitalism Unchristian? @TheHeritageFoundation",
+      "title": "Heaven or Hell: Is It Really God's Decision? #Theology",
+      "originalTitle": "Heaven or Hell: Is It Really God's Decision? #Theology",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 88,
+      "durationSeconds": 91,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-23T21:04:37Z",
-      "metadataFingerprint": "1d6fc5c901f87b221fae8eadeb9fbe4018b27656262751195321ae23597ddea7"
+      "publishedAt": "2026-10-28T15:00:40Z",
+      "metadataFingerprint": "7263a77f724d6d718f4d275b808183a28ade0395689d565a18380d26fcb6100b"
     },
     {
       "id": "hcVNopzoO6I",
@@ -1288,20 +1288,20 @@
       "metadataFingerprint": "9e50f2404707db809055b3c2da3f6a02f7b40230ce0f1cef1ac18b80a8dd5fa3"
     },
     {
-      "id": "iqIy2QBzBLw",
+      "id": "pDXTK0ffEQ8",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Finding God’s Will Shouldn’t Be This Hard @STRvideos",
-      "originalTitle": "Finding God’s Will Shouldn’t Be This Hard @STRvideos",
+      "title": "What Does It Mean to Be FREE in Christ? with @thebeatagp",
+      "originalTitle": "What Does It Mean to Be FREE in Christ? with @thebeatagp",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 174,
+      "durationSeconds": 69,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-23T15:00:21Z",
-      "metadataFingerprint": "9bf7574b1e4a467253bf75ea16b92fbbaf9f1ca67e252d5d60bf08f3b2b815a4"
+      "publishedAt": "2026-10-27T15:00:04Z",
+      "metadataFingerprint": "f34793cdc918c949c1db9d0af4eeff00e06b4b0a34ac94f556bf5fe47c9a63e7"
     },
     {
       "id": "I9TS4kdoGEw",
@@ -1320,20 +1320,20 @@
       "metadataFingerprint": "2e1a35ecc2e9d251c954f8faadf79fec5b6298feddfd8f6dd12ab8f391119673"
     },
     {
-      "id": "Rwz__3ZMVLA",
+      "id": "-jXvSKwiqBY",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Do We Really Know What Jesus Said?",
-      "originalTitle": "Do We Really Know What Jesus Said?",
+      "title": "Why Is the Bible Silent About Dinosaurs? #Theology",
+      "originalTitle": "Why Is the Bible Silent About Dinosaurs? #Theology",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 178,
+      "durationSeconds": 121,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-22T23:45:31Z",
-      "metadataFingerprint": "6673815e4a31284db1fd3310205a979c86cf755eb37a9a2181a4e60f82911195"
+      "publishedAt": "2026-10-26T15:00:15Z",
+      "metadataFingerprint": "f6b449491c4a4f85aed1a7dce15a05c73cfbde683076b8dfc13e15fdd2c4e0a7"
     },
     {
       "id": "UmklcIE7ZtI",
@@ -1352,20 +1352,20 @@
       "metadataFingerprint": "c30d8cceca2c8d80ccdc4cdf2f1ff81d1558fbbb45ede1c980e57f66e1d822a5"
     },
     {
-      "id": "5McUucDfzIA",
+      "id": "xAQL-rjIboA",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Will We See Our Pets in Heaven? @drchipbennett #Theology",
-      "originalTitle": "Will We See Our Pets in Heaven? @drchipbennett #Theology",
+      "title": "Is Capitalism Unchristian? @TheHeritageFoundation",
+      "originalTitle": "Is Capitalism Unchristian? @TheHeritageFoundation",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 75,
+      "durationSeconds": 88,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-21T15:00:13Z",
-      "metadataFingerprint": "e4223f2fd2ca444fc8cbcec35a112c8fbf2ceccd51c88f5e5f2e39a9d3353561"
+      "publishedAt": "2026-10-23T21:04:37Z",
+      "metadataFingerprint": "1d6fc5c901f87b221fae8eadeb9fbe4018b27656262751195321ae23597ddea7"
     },
     {
       "id": "9M0AMjPb-8c",
@@ -1384,20 +1384,20 @@
       "metadataFingerprint": "c7b9bc094928860b8b643f43aaed67ea84876ca2b801de8cb8bc7ee4c782e4cb"
     },
     {
-      "id": "t7cOzEuduO8",
+      "id": "iqIy2QBzBLw",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Can Human Rights Survive Without Christianity?",
-      "originalTitle": "Can Human Rights Survive Without Christianity?",
+      "title": "Finding God’s Will Shouldn’t Be This Hard @STRvideos",
+      "originalTitle": "Finding God’s Will Shouldn’t Be This Hard @STRvideos",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 112,
+      "durationSeconds": 174,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-20T21:59:42Z",
-      "metadataFingerprint": "6ba2b8f857836e2ad1bb339701a1a87e82da70924d62763f9c7b4daf05e4c568"
+      "publishedAt": "2026-10-23T15:00:21Z",
+      "metadataFingerprint": "9bf7574b1e4a467253bf75ea16b92fbbaf9f1ca67e252d5d60bf08f3b2b815a4"
     },
     {
       "id": "LeY3rtrkxNA",
@@ -1416,20 +1416,20 @@
       "metadataFingerprint": "f82706ce6f561ea3756dc151a639a25fc87533d1c0037aedf4dbcbc60a825a12"
     },
     {
-      "id": "WOZ-gRojvDw",
+      "id": "Rwz__3ZMVLA",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Why Are Christians Still Carrying Shame? @thebeatagp",
-      "originalTitle": "Why Are Christians Still Carrying Shame? @thebeatagp",
+      "title": "Do We Really Know What Jesus Said?",
+      "originalTitle": "Do We Really Know What Jesus Said?",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 104,
+      "durationSeconds": 178,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-20T15:00:02Z",
-      "metadataFingerprint": "33c36cd9609e974073465153bb3ed8d1904928857ddb41cee3f3b34072a5cfde"
+      "publishedAt": "2026-10-22T23:45:31Z",
+      "metadataFingerprint": "6673815e4a31284db1fd3310205a979c86cf755eb37a9a2181a4e60f82911195"
     },
     {
       "id": "O9nelf_Yti8",
@@ -1448,20 +1448,20 @@
       "metadataFingerprint": "125bb818cf2a1100f09e8813c6ad2048cb6f98bbc3968cc617cd01e8dc60b4e3"
     },
     {
-      "id": "bqt-L9o907E",
+      "id": "5McUucDfzIA",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Rocket Scientists Can't Explain THIS #Resurrection ‪‪@JeremiahJohnstonPhD",
-      "originalTitle": "Rocket Scientists Can't Explain THIS #Resurrection ‪‪@JeremiahJohnstonPhD",
+      "title": "Will We See Our Pets in Heaven? @drchipbennett #Theology",
+      "originalTitle": "Will We See Our Pets in Heaven? @drchipbennett #Theology",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 130,
+      "durationSeconds": 75,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-18T15:00:37Z",
-      "metadataFingerprint": "d5328950089833c03c4e50fdf0f58d54744db14648782188c3079bc5175ed8e0"
+      "publishedAt": "2026-10-21T15:00:13Z",
+      "metadataFingerprint": "e4223f2fd2ca444fc8cbcec35a112c8fbf2ceccd51c88f5e5f2e39a9d3353561"
     },
     {
       "id": "LO3dJj3xdGA",
@@ -1480,20 +1480,20 @@
       "metadataFingerprint": "0ba94b70893b0b2058516371608519d8d48b463cd96c27030a948f4c508bec19"
     },
     {
-      "id": "29JmmBLDoXM",
+      "id": "t7cOzEuduO8",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Q&A - Does God Miss Lucifer?",
-      "originalTitle": "Q&A - Does God Miss Lucifer?",
+      "title": "Can Human Rights Survive Without Christianity?",
+      "originalTitle": "Can Human Rights Survive Without Christianity?",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 119,
+      "durationSeconds": 112,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-17T14:00:23Z",
-      "metadataFingerprint": "8c0a08a229609fbec5c3e3d6e14948452938ec900bd906f26b4e33cd2750c167"
+      "publishedAt": "2026-10-20T21:59:42Z",
+      "metadataFingerprint": "6ba2b8f857836e2ad1bb339701a1a87e82da70924d62763f9c7b4daf05e4c568"
     },
     {
       "id": "wfVSm-cm9V0",
@@ -1512,20 +1512,20 @@
       "metadataFingerprint": "3f782abec3814fa5cde5c44091eb50fe774522946428015e2ef3d80a56163da0"
     },
     {
-      "id": "kYuRAEQCHyo",
+      "id": "WOZ-gRojvDw",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Does God Still Speak to Us Today? @STRvideos",
-      "originalTitle": "Does God Still Speak to Us Today? @STRvideos",
+      "title": "Why Are Christians Still Carrying Shame? @thebeatagp",
+      "originalTitle": "Why Are Christians Still Carrying Shame? @thebeatagp",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 177,
+      "durationSeconds": 104,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-16T15:00:28Z",
-      "metadataFingerprint": "2746d71506b43ae44019e07744f7dbc57557ed0294ef19f49b79b2663c9d6a46"
+      "publishedAt": "2026-10-20T15:00:02Z",
+      "metadataFingerprint": "33c36cd9609e974073465153bb3ed8d1904928857ddb41cee3f3b34072a5cfde"
     },
     {
       "id": "pJMCqpBLeYA",
@@ -1544,10 +1544,10 @@
       "metadataFingerprint": "7e9619d89582969658c5b3936a783870910705db7d8527a6c8716d50a89ff7cd"
     },
     {
-      "id": "Fp2XQB3qZfk",
+      "id": "bqt-L9o907E",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "How Can I Forgive My Uncle? #ChristianLiving",
-      "originalTitle": "How Can I Forgive My Uncle? #ChristianLiving",
+      "title": "Rocket Scientists Can't Explain THIS #Resurrection ‪‪@JeremiahJohnstonPhD",
+      "originalTitle": "Rocket Scientists Can't Explain THIS #Resurrection ‪‪@JeremiahJohnstonPhD",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
@@ -1556,8 +1556,8 @@
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-15T18:00:14Z",
-      "metadataFingerprint": "32061b887da26923af68c8b316f4181dac492b98e199ba4e01951857282cc357"
+      "publishedAt": "2026-10-18T15:00:37Z",
+      "metadataFingerprint": "d5328950089833c03c4e50fdf0f58d54744db14648782188c3079bc5175ed8e0"
     },
     {
       "id": "9eFI7rk-NTA",
@@ -1576,20 +1576,20 @@
       "metadataFingerprint": "c6085273fcc2a2bfc1ef421d56ae488b0b8ea611621e2be61a1481822e503b77"
     },
     {
-      "id": "lyVgo1_vD5c",
+      "id": "29JmmBLDoXM",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Agnostic Asks: Are Aliens Real? #Bible",
-      "originalTitle": "Agnostic Asks: Are Aliens Real? #Bible",
+      "title": "Q&A - Does God Miss Lucifer?",
+      "originalTitle": "Q&A - Does God Miss Lucifer?",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 127,
+      "durationSeconds": 119,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-14T15:00:11Z",
-      "metadataFingerprint": "a3e3e0d5c86ce0caa426972060171148d8269a7ce2c27530291a58b8926ceb70"
+      "publishedAt": "2026-10-17T14:00:23Z",
+      "metadataFingerprint": "8c0a08a229609fbec5c3e3d6e14948452938ec900bd906f26b4e33cd2750c167"
     },
     {
       "id": "fRJ6lA871Xc",
@@ -1608,20 +1608,20 @@
       "metadataFingerprint": "7b988f543d6cb4eea1f92f9bc2d7bd91fe0f5efe2ba55bbf9c30880c89c782b4"
     },
     {
-      "id": "j3gpDIpXkQE",
+      "id": "kYuRAEQCHyo",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Why Were Moses & Elijah at the Transfiguration? @apologeticsroadshow",
-      "originalTitle": "Why Were Moses & Elijah at the Transfiguration? @apologeticsroadshow",
+      "title": "Does God Still Speak to Us Today? @STRvideos",
+      "originalTitle": "Does God Still Speak to Us Today? @STRvideos",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
-      "durationSeconds": 128,
+      "durationSeconds": 177,
       "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-13T15:00:37Z",
-      "metadataFingerprint": "b9d4a6f98083a52473b1b7aad7ac2fc2673bf7e226010894a19e3793db7d30bc"
+      "publishedAt": "2026-10-16T15:00:28Z",
+      "metadataFingerprint": "2746d71506b43ae44019e07744f7dbc57557ed0294ef19f49b79b2663c9d6a46"
     },
     {
       "id": "a7b2gsRg29I",
@@ -1640,10 +1640,10 @@
       "metadataFingerprint": "34c5df30b279bb6efeeaca15d87777650a725a0d174da13c42799cabf1c26b43"
     },
     {
-      "id": "SmnLAoaQyPw",
+      "id": "Fp2XQB3qZfk",
       "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
-      "title": "Taoist Argument Falls Apart in SECONDS!",
-      "originalTitle": "Taoist Argument Falls Apart in SECONDS!",
+      "title": "How Can I Forgive My Uncle? #ChristianLiving",
+      "originalTitle": "How Can I Forgive My Uncle? #ChristianLiving",
       "speaker": "Cross Examined speakers",
       "channel": "Cross Examined",
       "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
@@ -1652,8 +1652,8 @@
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-13T15:00:27Z",
-      "metadataFingerprint": "e8c827984798c496f98c3ac6b93255916e35cc73f32846f08ce27d4a4c3ed926"
+      "publishedAt": "2026-10-15T18:00:14Z",
+      "metadataFingerprint": "32061b887da26923af68c8b316f4181dac492b98e199ba4e01951857282cc357"
     },
     {
       "id": "EkSoauE-OSw",
@@ -1672,20 +1672,20 @@
       "metadataFingerprint": "69feeb90cc63bf06763712b480effbee91c32d0050de36a25c57c8a3466d93d2"
     },
     {
-      "id": "4Ek6EpmHZKA",
-      "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "MIT Scientist Believes Jesus Is Risen 🙌",
-      "originalTitle": "MIT Scientist Believes Jesus Is Risen 🙌",
-      "speaker": "Daily Dose of Wisdom guests",
-      "channel": "Daily Dose Of Wisdom",
-      "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 29,
-      "summary": "A short video published by Daily Dose Of Wisdom.",
+      "id": "lyVgo1_vD5c",
+      "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
+      "title": "Agnostic Asks: Are Aliens Real? #Bible",
+      "originalTitle": "Agnostic Asks: Are Aliens Real? #Bible",
+      "speaker": "Cross Examined speakers",
+      "channel": "Cross Examined",
+      "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
+      "durationSeconds": 127,
+      "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-12T19:00:35Z",
-      "metadataFingerprint": "cb0f5e65d45733f6d5522b5768ec3377ae4963f021d1d23a68697cee2f35cd39"
+      "publishedAt": "2026-10-14T15:00:11Z",
+      "metadataFingerprint": "a3e3e0d5c86ce0caa426972060171148d8269a7ce2c27530291a58b8926ceb70"
     },
     {
       "id": "pwYO94sqhxI",
@@ -1704,20 +1704,20 @@
       "metadataFingerprint": "ab8fb81d465cce54ed538c0f5d2a0b50d6160d0c0012087d1fbd199239645069"
     },
     {
-      "id": "HvgJWJN3fho",
-      "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "The Quran FAILS Its Own Test!",
-      "originalTitle": "The Quran FAILS Its Own Test!",
-      "speaker": "Daily Dose of Wisdom guests",
-      "channel": "Daily Dose Of Wisdom",
-      "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 76,
-      "summary": "A short video published by Daily Dose Of Wisdom.",
+      "id": "j3gpDIpXkQE",
+      "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
+      "title": "Why Were Moses & Elijah at the Transfiguration? @apologeticsroadshow",
+      "originalTitle": "Why Were Moses & Elijah at the Transfiguration? @apologeticsroadshow",
+      "speaker": "Cross Examined speakers",
+      "channel": "Cross Examined",
+      "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
+      "durationSeconds": 128,
+      "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-10T17:00:34Z",
-      "metadataFingerprint": "09f31faf97553550b31abf50d9c40ff1b70be32c3d76d07ac67d2bab71380ac7"
+      "publishedAt": "2026-10-13T15:00:37Z",
+      "metadataFingerprint": "b9d4a6f98083a52473b1b7aad7ac2fc2673bf7e226010894a19e3793db7d30bc"
     },
     {
       "id": "_fy_3kQ1OXA",
@@ -1736,20 +1736,20 @@
       "metadataFingerprint": "f1e48f5b36d80add5c015e79df19e0397a64572f06dac2ab19c4ea9634db9f07"
     },
     {
-      "id": "BPldvqUFVe8",
-      "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "What Is The Bible?",
-      "originalTitle": "What Is The Bible?",
-      "speaker": "Daily Dose of Wisdom guests",
-      "channel": "Daily Dose Of Wisdom",
-      "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 23,
-      "summary": "A short video published by Daily Dose Of Wisdom.",
+      "id": "SmnLAoaQyPw",
+      "channelID": "UCedYGs_lqq1uNet0u7qlSyQ",
+      "title": "Taoist Argument Falls Apart in SECONDS!",
+      "originalTitle": "Taoist Argument Falls Apart in SECONDS!",
+      "speaker": "Cross Examined speakers",
+      "channel": "Cross Examined",
+      "channelURL": "https://www.youtube.com/channel/UCedYGs_lqq1uNet0u7qlSyQ",
+      "durationSeconds": 130,
+      "summary": "A short video published by Cross Examined.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-09T05:00:36Z",
-      "metadataFingerprint": "34e56d1d3508178d0ab614b2043485ac30d782228c489084d87aa5daf7fc238a"
+      "publishedAt": "2026-10-13T15:00:27Z",
+      "metadataFingerprint": "e8c827984798c496f98c3ac6b93255916e35cc73f32846f08ce27d4a4c3ed926"
     },
     {
       "id": "rV7PIRXYlIo",
@@ -1768,20 +1768,20 @@
       "metadataFingerprint": "6eeaf19a711fd5225d599ada53eb0d566a8b2882ec7e7d93e06ccbd62a88f9f0"
     },
     {
-      "id": "MNX-Fo8e_lU",
+      "id": "4Ek6EpmHZKA",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "MIC DROP Ending! 🔥",
-      "originalTitle": "MIC DROP Ending! 🔥",
+      "title": "MIT Scientist Believes Jesus Is Risen 🙌",
+      "originalTitle": "MIT Scientist Believes Jesus Is Risen 🙌",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 180,
+      "durationSeconds": 29,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-04T17:00:20Z",
-      "metadataFingerprint": "56870c0b18a5c4ae1128f3adbe239c812f6891cf7d6addb72c8fd3808344b932"
+      "publishedAt": "2026-11-12T19:00:35Z",
+      "metadataFingerprint": "cb0f5e65d45733f6d5522b5768ec3377ae4963f021d1d23a68697cee2f35cd39"
     },
     {
       "id": "f5KGZQY3tkI",
@@ -1800,20 +1800,20 @@
       "metadataFingerprint": "eea55f2f812184ccdd00296283ea598d952471807be755f0de7eb94552d73c9a"
     },
     {
-      "id": "ydEgsGgglNw",
+      "id": "HvgJWJN3fho",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "Well that Backfired 😳",
-      "originalTitle": "Well that Backfired 😳",
+      "title": "The Quran FAILS Its Own Test!",
+      "originalTitle": "The Quran FAILS Its Own Test!",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 28,
+      "durationSeconds": 76,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-03T19:30:05Z",
-      "metadataFingerprint": "d3a1fe43e53fec50784f84dc6f0f99130cd0a3d90eade3e6c067f9cdcfc00cd7"
+      "publishedAt": "2026-11-10T17:00:34Z",
+      "metadataFingerprint": "09f31faf97553550b31abf50d9c40ff1b70be32c3d76d07ac67d2bab71380ac7"
     },
     {
       "id": "uQk--amrlgc",
@@ -1832,20 +1832,20 @@
       "metadataFingerprint": "d7abf829f1e378dc1c31cdd4016640450a86a458303ab9c89d578f35dd44667e"
     },
     {
-      "id": "Hdve9OFfJZA",
+      "id": "BPldvqUFVe8",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "300 Prophecies!? (Linked in Description) #jesus",
-      "originalTitle": "300 Prophecies!? (Linked in Description) #jesus",
+      "title": "What Is The Bible?",
+      "originalTitle": "What Is The Bible?",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 59,
+      "durationSeconds": 23,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-01T19:15:11Z",
-      "metadataFingerprint": "0fad53bbe7b885ff0a0416de459a6eabf0d25908cf0f9896a18748c355955831"
+      "publishedAt": "2026-11-09T05:00:36Z",
+      "metadataFingerprint": "34e56d1d3508178d0ab614b2043485ac30d782228c489084d87aa5daf7fc238a"
     },
     {
       "id": "fQfrqD2BOaQ",
@@ -1864,20 +1864,20 @@
       "metadataFingerprint": "d1ed581c214189c984bbfdff8564571bd84d8bbfe0d3bd4859f223c8ce770310"
     },
     {
-      "id": "vVlDFEUECzw",
+      "id": "MNX-Fo8e_lU",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "Jesus Rescues Man From ISLAM ❤️",
-      "originalTitle": "Jesus Rescues Man From ISLAM ❤️",
+      "title": "MIC DROP Ending! 🔥",
+      "originalTitle": "MIC DROP Ending! 🔥",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 112,
+      "durationSeconds": 180,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-21T14:30:30Z",
-      "metadataFingerprint": "6011d2397f809211bab3de8a77a8d2c30749fc5f2a108ce9e45153c1dbe08999"
+      "publishedAt": "2026-11-04T17:00:20Z",
+      "metadataFingerprint": "56870c0b18a5c4ae1128f3adbe239c812f6891cf7d6addb72c8fd3808344b932"
     },
     {
       "id": "-JjH0yKKsxM",
@@ -1896,20 +1896,20 @@
       "metadataFingerprint": "0422891a26f96ebb9889c5e02d3613e7bf490275653b537d81e1edc609163683"
     },
     {
-      "id": "0BRbCHsRFUo",
+      "id": "ydEgsGgglNw",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "We Agree! ✅ \"God Gives Eternal Life\"",
-      "originalTitle": "We Agree! ✅ \"God Gives Eternal Life\"",
+      "title": "Well that Backfired 😳",
+      "originalTitle": "Well that Backfired 😳",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 46,
+      "durationSeconds": 28,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-18T20:00:06Z",
-      "metadataFingerprint": "da4e95b62590ee4473bcdab315f4d1e207d255c925769f31599fc0c548a88b6b"
+      "publishedAt": "2026-10-03T19:30:05Z",
+      "metadataFingerprint": "d3a1fe43e53fec50784f84dc6f0f99130cd0a3d90eade3e6c067f9cdcfc00cd7"
     },
     {
       "id": "t_DILYyYPpw",
@@ -1928,20 +1928,20 @@
       "metadataFingerprint": "bef684cc80c56e99e25a1c018de134dd4986bfbffbfe433531e657668c4b67c8"
     },
     {
-      "id": "gTEnCU51fkI",
+      "id": "Hdve9OFfJZA",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "And The Creator Entered Creation (That's Jesus) 🤯",
-      "originalTitle": "And The Creator Entered Creation (That's Jesus) 🤯",
+      "title": "300 Prophecies!? (Linked in Description) #jesus",
+      "originalTitle": "300 Prophecies!? (Linked in Description) #jesus",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 68,
+      "durationSeconds": 59,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-16T19:15:15Z",
-      "metadataFingerprint": "4424d760a781875396e180ea3ad20545c7f6dcb86432196029c8e568d8229f27"
+      "publishedAt": "2026-10-01T19:15:11Z",
+      "metadataFingerprint": "0fad53bbe7b885ff0a0416de459a6eabf0d25908cf0f9896a18748c355955831"
     },
     {
       "id": "B6-EroLd490",
@@ -1960,20 +1960,20 @@
       "metadataFingerprint": "079497f429d8f1e995c2421aaefb1a833ff49019c53df81a1aee63bfd19add31"
     },
     {
-      "id": "ieU2KYOff_Q",
+      "id": "vVlDFEUECzw",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "The \"4 E's\" That Prove Christianity",
-      "originalTitle": "The \"4 E's\" That Prove Christianity",
+      "title": "Jesus Rescues Man From ISLAM ❤️",
+      "originalTitle": "Jesus Rescues Man From ISLAM ❤️",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 93,
+      "durationSeconds": 112,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-08T21:30:08Z",
-      "metadataFingerprint": "52d5ab3f0a78acf383aed8bd5a436dcc196307c231d2aaa6eefd5673cc9e2be7"
+      "publishedAt": "2026-09-21T14:30:30Z",
+      "metadataFingerprint": "6011d2397f809211bab3de8a77a8d2c30749fc5f2a108ce9e45153c1dbe08999"
     },
     {
       "id": "KOiKH-epqmQ",
@@ -1992,20 +1992,20 @@
       "metadataFingerprint": "aa71bc2387084fd921c34b98a67d3e893fe204790648d2b1e73df250b5cc2489"
     },
     {
-      "id": "kbwhGYDugMU",
+      "id": "0BRbCHsRFUo",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "He Tried To Disprove Christianity",
-      "originalTitle": "He Tried To Disprove Christianity",
+      "title": "We Agree! ✅ \"God Gives Eternal Life\"",
+      "originalTitle": "We Agree! ✅ \"God Gives Eternal Life\"",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 153,
+      "durationSeconds": 46,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-08T16:00:06Z",
-      "metadataFingerprint": "012cd9204913e932554bf0e4406a9bab60b29205727a3e8bb0184230fee1cc12"
+      "publishedAt": "2026-09-18T20:00:06Z",
+      "metadataFingerprint": "da4e95b62590ee4473bcdab315f4d1e207d255c925769f31599fc0c548a88b6b"
     },
     {
       "id": "ml1vgLTx0tQ",
@@ -2024,20 +2024,20 @@
       "metadataFingerprint": "8548fe1c0109289ee247364908f79e8132d06d2c79889078a0bdddcc1395a4bb"
     },
     {
-      "id": "E4mz2g-ZnnY",
+      "id": "gTEnCU51fkI",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "Humans Are \"In God's Image\"",
-      "originalTitle": "Humans Are \"In God's Image\"",
+      "title": "And The Creator Entered Creation (That's Jesus) 🤯",
+      "originalTitle": "And The Creator Entered Creation (That's Jesus) 🤯",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 46,
+      "durationSeconds": 68,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-04T16:00:27Z",
-      "metadataFingerprint": "f3759c5dc1aec5509cdd831f8acea4af7acc16edd5500e8fb4f9c28cbd462dec"
+      "publishedAt": "2026-09-16T19:15:15Z",
+      "metadataFingerprint": "4424d760a781875396e180ea3ad20545c7f6dcb86432196029c8e568d8229f27"
     },
     {
       "id": "NUCF1wXjplc",
@@ -2056,20 +2056,20 @@
       "metadataFingerprint": "9918f3e16d87cb4cfb8aeca634e1fb60723f3358ecc60fb6de665e1ab37bb093"
     },
     {
-      "id": "p3xmLpNqGQs",
+      "id": "ieU2KYOff_Q",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "No light = Darkness | No God = Hell",
-      "originalTitle": "No light = Darkness | No God = Hell",
+      "title": "The \"4 E's\" That Prove Christianity",
+      "originalTitle": "The \"4 E's\" That Prove Christianity",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 90,
+      "durationSeconds": 93,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-08-21T17:00:08Z",
-      "metadataFingerprint": "5d87981384b34740e26d677a6f960f8d846bffce65424c42e1c4e366d5b7cf2e"
+      "publishedAt": "2026-09-08T21:30:08Z",
+      "metadataFingerprint": "52d5ab3f0a78acf383aed8bd5a436dcc196307c231d2aaa6eefd5673cc9e2be7"
     },
     {
       "id": "iTEHdT1xnnU",
@@ -2088,20 +2088,20 @@
       "metadataFingerprint": "50f1724bfbe53b219b1500ede86f502b00b61345f188d11c09d700fd7e115ffc"
     },
     {
-      "id": "DHWb_lRqaWs",
+      "id": "kbwhGYDugMU",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "How God SPEAKS 🤯",
-      "originalTitle": "How God SPEAKS 🤯",
+      "title": "He Tried To Disprove Christianity",
+      "originalTitle": "He Tried To Disprove Christianity",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 134,
+      "durationSeconds": 153,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-08-16T00:30:04Z",
-      "metadataFingerprint": "c5a1a8a044a572c2adfc713a502230905c41367f608ce5ed3baa1ea4a75f5650"
+      "publishedAt": "2026-09-08T16:00:06Z",
+      "metadataFingerprint": "012cd9204913e932554bf0e4406a9bab60b29205727a3e8bb0184230fee1cc12"
     },
     {
       "id": "Jq330eIcQRY",
@@ -2120,20 +2120,20 @@
       "metadataFingerprint": "e4d28273493d7aed8496f740c1d244dcfe3f699531cd92361dc787b8642ab10c"
     },
     {
-      "id": "Ne6lMp58o5w",
+      "id": "E4mz2g-ZnnY",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "DAY 1 \"Let There Be Sun\" (No!)",
-      "originalTitle": "DAY 1 \"Let There Be Sun\" (No!)",
+      "title": "Humans Are \"In God's Image\"",
+      "originalTitle": "Humans Are \"In God's Image\"",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 54,
+      "durationSeconds": 46,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-08-13T19:00:05Z",
-      "metadataFingerprint": "b8039c4d584894c16a1f6ba6331a35eafc9e4eeee6db205d5e05905b9507b9a5"
+      "publishedAt": "2026-09-04T16:00:27Z",
+      "metadataFingerprint": "f3759c5dc1aec5509cdd831f8acea4af7acc16edd5500e8fb4f9c28cbd462dec"
     },
     {
       "id": "PXBUogLSi5Y",
@@ -2152,20 +2152,20 @@
       "metadataFingerprint": "0c195baf48a572634bd730efd10e58a7ee5c894770f391edea114c5546229e69"
     },
     {
-      "id": "BSmO45j0xEk",
+      "id": "p3xmLpNqGQs",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "POWERFUL! (Why ALL People Need Forgiveness)",
-      "originalTitle": "POWERFUL! (Why ALL People Need Forgiveness)",
+      "title": "No light = Darkness | No God = Hell",
+      "originalTitle": "No light = Darkness | No God = Hell",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 56,
+      "durationSeconds": 90,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-08-11T17:00:20Z",
-      "metadataFingerprint": "3ebe64cc87a367a8f83a794486d76ffd7332beeaa4b4f9642c26b632d1e8315d"
+      "publishedAt": "2026-08-21T17:00:08Z",
+      "metadataFingerprint": "5d87981384b34740e26d677a6f960f8d846bffce65424c42e1c4e366d5b7cf2e"
     },
     {
       "id": "_enW5lHBAkc",
@@ -2184,20 +2184,20 @@
       "metadataFingerprint": "58ea9daba2573fe356c77ae40b1543990ef32fc48a4ad5063930d956a0eaf983"
     },
     {
-      "id": "n0SvdOHnl7Q",
+      "id": "DHWb_lRqaWs",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "@GodLogic DEBUNKS Top Muslim Myth About Jesus",
-      "originalTitle": "@GodLogic DEBUNKS Top Muslim Myth About Jesus",
+      "title": "How God SPEAKS 🤯",
+      "originalTitle": "How God SPEAKS 🤯",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 101,
+      "durationSeconds": 134,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-08-09T19:00:34Z",
-      "metadataFingerprint": "1c93d4211f8ff7a0db75d6fae79cf9a7403644f5b31eee598b17c1036e328f82"
+      "publishedAt": "2026-08-16T00:30:04Z",
+      "metadataFingerprint": "c5a1a8a044a572c2adfc713a502230905c41367f608ce5ed3baa1ea4a75f5650"
     },
     {
       "id": "FMYSOwsqwbI",
@@ -2216,20 +2216,20 @@
       "metadataFingerprint": "6d2badc64c67d0c60a267b00b13129a8ebcf635ccd58c29cb7cf108c0680a10f"
     },
     {
-      "id": "eNnHh0VZUFc",
+      "id": "Ne6lMp58o5w",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "John Lennox Answers Atheists Question (2 levels)",
-      "originalTitle": "John Lennox Answers Atheists Question (2 levels)",
+      "title": "DAY 1 \"Let There Be Sun\" (No!)",
+      "originalTitle": "DAY 1 \"Let There Be Sun\" (No!)",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 90,
+      "durationSeconds": 54,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-08-08T19:00:05Z",
-      "metadataFingerprint": "2459b5633a10aeafd564f1b4b4ac5ad5b59859a94e330faa258504b8b53f5373"
+      "publishedAt": "2026-08-13T19:00:05Z",
+      "metadataFingerprint": "b8039c4d584894c16a1f6ba6331a35eafc9e4eeee6db205d5e05905b9507b9a5"
     },
     {
       "id": "ZOSf1Su8L4w",
@@ -2248,20 +2248,20 @@
       "metadataFingerprint": "1e1b78f29a212696835f232a1ec399950b55a6a728e919f36d577002144c83dd"
     },
     {
-      "id": "GwIE7F2Vbjs",
+      "id": "BSmO45j0xEk",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "From ISLAM to JESUS!!!",
-      "originalTitle": "From ISLAM to JESUS!!!",
+      "title": "POWERFUL! (Why ALL People Need Forgiveness)",
+      "originalTitle": "POWERFUL! (Why ALL People Need Forgiveness)",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 146,
+      "durationSeconds": 56,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-08-07T15:55:32Z",
-      "metadataFingerprint": "93e7c86658fc6aaea7ebe62b10bbf965148cb704c76bc435857d83c871c7c0ca"
+      "publishedAt": "2026-08-11T17:00:20Z",
+      "metadataFingerprint": "3ebe64cc87a367a8f83a794486d76ffd7332beeaa4b4f9642c26b632d1e8315d"
     },
     {
       "id": "eMVtJ1q-qJg",
@@ -2280,20 +2280,20 @@
       "metadataFingerprint": "161e8cf36edf8183e3654902c6096d8e300de02a0420b43553243b6c33d070bf"
     },
     {
-      "id": "LyYxi94e7Ns",
+      "id": "n0SvdOHnl7Q",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "Why Islam Is False.",
-      "originalTitle": "Why Islam Is False.",
+      "title": "@GodLogic DEBUNKS Top Muslim Myth About Jesus",
+      "originalTitle": "@GodLogic DEBUNKS Top Muslim Myth About Jesus",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 67,
+      "durationSeconds": 101,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-07-24T19:00:23Z",
-      "metadataFingerprint": "0fa4a2feb46a817f6aa4b7be00125189b98a515d9e29954c637d7c0670d24720"
+      "publishedAt": "2026-08-09T19:00:34Z",
+      "metadataFingerprint": "1c93d4211f8ff7a0db75d6fae79cf9a7403644f5b31eee598b17c1036e328f82"
     },
     {
       "id": "Us-1UAxnfQc",
@@ -2312,20 +2312,20 @@
       "metadataFingerprint": "c8ea1ad386542dc7f351c87f0aa4b2503a7c02ad83310da07e095a61feaf3511"
     },
     {
-      "id": "rfaFUhTzq8A",
+      "id": "eNnHh0VZUFc",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "God Is The BEST Abolitionist.",
-      "originalTitle": "God Is The BEST Abolitionist.",
+      "title": "John Lennox Answers Atheists Question (2 levels)",
+      "originalTitle": "John Lennox Answers Atheists Question (2 levels)",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 66,
+      "durationSeconds": 90,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-07-23T19:30:23Z",
-      "metadataFingerprint": "b36f36eae1482090dc3fccf514fa740220d1a1b768b0b7e234f8972dabaadda4"
+      "publishedAt": "2026-08-08T19:00:05Z",
+      "metadataFingerprint": "2459b5633a10aeafd564f1b4b4ac5ad5b59859a94e330faa258504b8b53f5373"
     },
     {
       "id": "SBKJxUz7bcs",
@@ -2344,20 +2344,20 @@
       "metadataFingerprint": "673a58906dc5c4459b09faaa16da82dfa7027462a3c1950e92837867333fdfa9"
     },
     {
-      "id": "aFNRJgiEE8E",
+      "id": "GwIE7F2Vbjs",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "He Asked AI to Pick a Religion… The Answer Shocked Him",
-      "originalTitle": "He Asked AI to Pick a Religion… The Answer Shocked Him",
+      "title": "From ISLAM to JESUS!!!",
+      "originalTitle": "From ISLAM to JESUS!!!",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 61,
+      "durationSeconds": 146,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-06-26T13:05:18Z",
-      "metadataFingerprint": "8e94483c6f06d28710f91c508e34ffde1e64e28903a90a74ad996b51cf8eebef"
+      "publishedAt": "2026-08-07T15:55:32Z",
+      "metadataFingerprint": "93e7c86658fc6aaea7ebe62b10bbf965148cb704c76bc435857d83c871c7c0ca"
     },
     {
       "id": "VEDd4rnJD5U",
@@ -2376,20 +2376,20 @@
       "metadataFingerprint": "cbd9f4a48ecaeee7767f5ea43229be4f1bcd7a8fa1f8dcd7433ae55a8a2ee330"
     },
     {
-      "id": "pwFCOajT7lE",
+      "id": "LyYxi94e7Ns",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "Scientists Were Shocked by Noah’s Ark Design",
-      "originalTitle": "Scientists Were Shocked by Noah’s Ark Design",
+      "title": "Why Islam Is False.",
+      "originalTitle": "Why Islam Is False.",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 45,
+      "durationSeconds": 67,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-06-22T13:30:17Z",
-      "metadataFingerprint": "f6205661b98e08fe1fd3ec697fc56b5d2e66c4075791411893789dc518d2885e"
+      "publishedAt": "2026-07-24T19:00:23Z",
+      "metadataFingerprint": "0fa4a2feb46a817f6aa4b7be00125189b98a515d9e29954c637d7c0670d24720"
     },
     {
       "id": "Mz0dSe997vw",
@@ -2408,20 +2408,20 @@
       "metadataFingerprint": "137e16a191c755d918c6e44560f2796cdace53ed44f4f582606314a95f1e9b53"
     },
     {
-      "id": "9JEsw__iABY",
+      "id": "rfaFUhTzq8A",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "“If There’s No God… Then What Defines Morality?”",
-      "originalTitle": "“If There’s No God… Then What Defines Morality?”",
+      "title": "God Is The BEST Abolitionist.",
+      "originalTitle": "God Is The BEST Abolitionist.",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 50,
+      "durationSeconds": 66,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-06-18T13:30:24Z",
-      "metadataFingerprint": "eb4af80f20b3b7bd5a6bcee9c3f65cc199b550d1faa653bb51c88923fecc7179"
+      "publishedAt": "2026-07-23T19:30:23Z",
+      "metadataFingerprint": "b36f36eae1482090dc3fccf514fa740220d1a1b768b0b7e234f8972dabaadda4"
     },
     {
       "id": "HqqFc15gH0s",
@@ -2440,20 +2440,20 @@
       "metadataFingerprint": "d9a9f1deafe3cce4422f57335304560b4e7291d023c84fc2f13b585424670683"
     },
     {
-      "id": "NepS_DLDk8U",
+      "id": "aFNRJgiEE8E",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "From Satanism to Jesus? His Story Left People Speechless",
-      "originalTitle": "From Satanism to Jesus? His Story Left People Speechless",
+      "title": "He Asked AI to Pick a Religion… The Answer Shocked Him",
+      "originalTitle": "He Asked AI to Pick a Religion… The Answer Shocked Him",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 54,
+      "durationSeconds": 61,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-06-12T13:05:13Z",
-      "metadataFingerprint": "c5fbf1839a338368dbe5b92c9014887cc96bbbffe1a52f8504bbe33f8c04c31b"
+      "publishedAt": "2026-06-26T13:05:18Z",
+      "metadataFingerprint": "8e94483c6f06d28710f91c508e34ffde1e64e28903a90a74ad996b51cf8eebef"
     },
     {
       "id": "G_9874B1GmI",
@@ -2472,20 +2472,20 @@
       "metadataFingerprint": "b919cb28ea7b9af4aae0059d7f8e274c82c74e936fb9c0d21ad16c472db9a59c"
     },
     {
-      "id": "R8J-i96uTqQ",
+      "id": "pwFCOajT7lE",
       "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "title": "“Son of God” Doesn’t Mean What You Think?",
-      "originalTitle": "“Son of God” Doesn’t Mean What You Think?",
+      "title": "Scientists Were Shocked by Noah’s Ark Design",
+      "originalTitle": "Scientists Were Shocked by Noah’s Ark Design",
       "speaker": "Daily Dose of Wisdom guests",
       "channel": "Daily Dose Of Wisdom",
       "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
-      "durationSeconds": 83,
+      "durationSeconds": 45,
       "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-06-10T14:17:16Z",
-      "metadataFingerprint": "7306a3e0c4153895cc815cd79968b399ca8b00398d2d54132e284eee7a40b267"
+      "publishedAt": "2026-06-22T13:30:17Z",
+      "metadataFingerprint": "f6205661b98e08fe1fd3ec697fc56b5d2e66c4075791411893789dc518d2885e"
     },
     {
       "id": "wbtwX-tELEQ",
@@ -2504,20 +2504,20 @@
       "metadataFingerprint": "a6a40df25b30766ef1c46802a26a658db532b94f9f5cca2d58b66ceae0559e96"
     },
     {
-      "id": "ES3KcHSlsuI",
-      "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "The Lies Of Satan",
-      "originalTitle": "The Lies Of Satan",
-      "speaker": "Taco Talks",
-      "channel": "Taco Talks",
-      "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 144,
-      "summary": "A short video published by Taco Talks.",
+      "id": "9JEsw__iABY",
+      "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
+      "title": "“If There’s No God… Then What Defines Morality?”",
+      "originalTitle": "“If There’s No God… Then What Defines Morality?”",
+      "speaker": "Daily Dose of Wisdom guests",
+      "channel": "Daily Dose Of Wisdom",
+      "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
+      "durationSeconds": 50,
+      "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-14T21:33:54Z",
-      "metadataFingerprint": "05ed0fe022f5f6327a65bf31f180e10ee7529824f083d47d8a4935eeded2414d"
+      "publishedAt": "2026-06-18T13:30:24Z",
+      "metadataFingerprint": "eb4af80f20b3b7bd5a6bcee9c3f65cc199b550d1faa653bb51c88923fecc7179"
     },
     {
       "id": "UlHZl5c18T0",
@@ -2536,20 +2536,20 @@
       "metadataFingerprint": "0c49675fd9f656de8ab08120673bc508257044ceac117ae54f0e77469495194d"
     },
     {
-      "id": "lZx2VtdDtl4",
-      "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "5 Sola Series Episode 3: Sola Fide",
-      "originalTitle": "5 Sola Series Episode 3: Sola Fide",
-      "speaker": "Taco Talks",
-      "channel": "Taco Talks",
-      "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 68,
-      "summary": "A short video published by Taco Talks.",
+      "id": "NepS_DLDk8U",
+      "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
+      "title": "From Satanism to Jesus? His Story Left People Speechless",
+      "originalTitle": "From Satanism to Jesus? His Story Left People Speechless",
+      "speaker": "Daily Dose of Wisdom guests",
+      "channel": "Daily Dose Of Wisdom",
+      "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
+      "durationSeconds": 54,
+      "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-14T17:10:28Z",
-      "metadataFingerprint": "370d78b56d7fadfc561770fa965ecfb658ab35850ece2c511d83924e74c6d2ab"
+      "publishedAt": "2026-06-12T13:05:13Z",
+      "metadataFingerprint": "c5fbf1839a338368dbe5b92c9014887cc96bbbffe1a52f8504bbe33f8c04c31b"
     },
     {
       "id": "ikyADk6qKHY",
@@ -2568,20 +2568,20 @@
       "metadataFingerprint": "8cd94d24904a7b55b071fd996e512ef36c529086fbe34a7be7b34f68d10c8a62"
     },
     {
-      "id": "-7o6bAnR2Xg",
-      "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "How Should Christian’s View The Green Green Puff Stuff",
-      "originalTitle": "How Should Christian’s View The Green Green Puff Stuff",
-      "speaker": "Taco Talks",
-      "channel": "Taco Talks",
-      "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 147,
-      "summary": "A short video published by Taco Talks.",
+      "id": "R8J-i96uTqQ",
+      "channelID": "UC0A9YrHgD5hZ2JXQrxRPHsw",
+      "title": "“Son of God” Doesn’t Mean What You Think?",
+      "originalTitle": "“Son of God” Doesn’t Mean What You Think?",
+      "speaker": "Daily Dose of Wisdom guests",
+      "channel": "Daily Dose Of Wisdom",
+      "channelURL": "https://www.youtube.com/channel/UC0A9YrHgD5hZ2JXQrxRPHsw",
+      "durationSeconds": 83,
+      "summary": "A short video published by Daily Dose Of Wisdom.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-14T00:58:33Z",
-      "metadataFingerprint": "3bbd643e5281b07479746542978565709731243913fbda6234a4f7186e887194"
+      "publishedAt": "2026-06-10T14:17:16Z",
+      "metadataFingerprint": "7306a3e0c4153895cc815cd79968b399ca8b00398d2d54132e284eee7a40b267"
     },
     {
       "id": "QBBBGU2P3Ic",
@@ -2600,20 +2600,20 @@
       "metadataFingerprint": "1a15822dcf67e01bcd42f7bb50d69c50189d6332ba54dd35ab5d9ff33546398b"
     },
     {
-      "id": "nQ1__FhTxSk",
+      "id": "ES3KcHSlsuI",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "5 Sola Series Episode 2: Sola Gratia",
-      "originalTitle": "5 Sola Series Episode 2: Sola Gratia",
+      "title": "The Lies Of Satan",
+      "originalTitle": "The Lies Of Satan",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 67,
+      "durationSeconds": 144,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-13T16:18:22Z",
-      "metadataFingerprint": "3fc024ecd2893f3413ed633493db2f8e3368cbc9c50f0ccc5d09eb8a87b76cfa"
+      "publishedAt": "2026-11-14T21:33:54Z",
+      "metadataFingerprint": "05ed0fe022f5f6327a65bf31f180e10ee7529824f083d47d8a4935eeded2414d"
     },
     {
       "id": "STqJoRBGROo",
@@ -2632,20 +2632,20 @@
       "metadataFingerprint": "218a49ecef4c3a2fefe9485c157e71e38ed9c9c1906e9e788a9dafc41c7c909e"
     },
     {
-      "id": "nioJw8YOIQQ",
+      "id": "lZx2VtdDtl4",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "5 Solas Series Episode 1: Sola Scriptura",
-      "originalTitle": "5 Solas Series Episode 1: Sola Scriptura",
+      "title": "5 Sola Series Episode 3: Sola Fide",
+      "originalTitle": "5 Sola Series Episode 3: Sola Fide",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 118,
+      "durationSeconds": 68,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-12T15:57:05Z",
-      "metadataFingerprint": "78c7a97d7bd9739b3e1adb92f55f24f179bd4dae9f09831a84c4b1a354a28b79"
+      "publishedAt": "2026-11-14T17:10:28Z",
+      "metadataFingerprint": "370d78b56d7fadfc561770fa965ecfb658ab35850ece2c511d83924e74c6d2ab"
     },
     {
       "id": "S7DJp4aRepY",
@@ -2664,20 +2664,20 @@
       "metadataFingerprint": "fcb5c13bee4dd9ac7c1a5445b7beac28ba4fa77d91dbb1990c1c9e5844b74758"
     },
     {
-      "id": "0cprUdZjbCg",
+      "id": "-7o6bAnR2Xg",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Every Christian NEEDS To Know THIS About Halal Meat",
-      "originalTitle": "Every Christian NEEDS To Know THIS About Halal Meat",
+      "title": "How Should Christian’s View The Green Green Puff Stuff",
+      "originalTitle": "How Should Christian’s View The Green Green Puff Stuff",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 173,
+      "durationSeconds": 147,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-11T20:47:07Z",
-      "metadataFingerprint": "76fd8e6c899353e5b472f2910b6f0e6c8f464adb839632b37c62b28b62f8a640"
+      "publishedAt": "2026-11-14T00:58:33Z",
+      "metadataFingerprint": "3bbd643e5281b07479746542978565709731243913fbda6234a4f7186e887194"
     },
     {
       "id": "N1VNil15aMI",
@@ -2696,20 +2696,20 @@
       "metadataFingerprint": "6c499aa47735b1f8b3d1d934635e5688be9ba024016d213e1c1885b690b7d7a3"
     },
     {
-      "id": "727VtosPvuA",
+      "id": "nQ1__FhTxSk",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "The Religion of Atheism",
-      "originalTitle": "The Religion of Atheism",
+      "title": "5 Sola Series Episode 2: Sola Gratia",
+      "originalTitle": "5 Sola Series Episode 2: Sola Gratia",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 149,
+      "durationSeconds": 67,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-09T16:35:57Z",
-      "metadataFingerprint": "9fcba76a2813fb8af6eb087d0fdd4837f0515f114ccac26ec77dc5e7bbbd5772"
+      "publishedAt": "2026-11-13T16:18:22Z",
+      "metadataFingerprint": "3fc024ecd2893f3413ed633493db2f8e3368cbc9c50f0ccc5d09eb8a87b76cfa"
     },
     {
       "id": "WJSbeAdA188",
@@ -2728,20 +2728,20 @@
       "metadataFingerprint": "0d46c91eec6c92a56eb61c8c8329f3d9fcff439ce81288205388440056b552bf"
     },
     {
-      "id": "6i7k8PtoEcY",
+      "id": "nioJw8YOIQQ",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Do You Have To Love Jesus To Be Saved?",
-      "originalTitle": "Do You Have To Love Jesus To Be Saved?",
+      "title": "5 Solas Series Episode 1: Sola Scriptura",
+      "originalTitle": "5 Solas Series Episode 1: Sola Scriptura",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 168,
+      "durationSeconds": 118,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-07T16:59:24Z",
-      "metadataFingerprint": "c029ecc6baa3cfe02605979c9eff2fb8bd3c169b89e3e209a4c0276f37f6203a"
+      "publishedAt": "2026-11-12T15:57:05Z",
+      "metadataFingerprint": "78c7a97d7bd9739b3e1adb92f55f24f179bd4dae9f09831a84c4b1a354a28b79"
     },
     {
       "id": "NWLZF8IkWxU",
@@ -2760,20 +2760,20 @@
       "metadataFingerprint": "2cf2968ea16a73ca294b49906323d1510637f1f4cb9d20daebbd0b09ce2ee7ce"
     },
     {
-      "id": "P2llfrZrRig",
+      "id": "0cprUdZjbCg",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "The Hebrew Roots Movement CAN Be Very Dangerous",
-      "originalTitle": "The Hebrew Roots Movement CAN Be Very Dangerous",
+      "title": "Every Christian NEEDS To Know THIS About Halal Meat",
+      "originalTitle": "Every Christian NEEDS To Know THIS About Halal Meat",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 155,
+      "durationSeconds": 173,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-06T20:58:10Z",
-      "metadataFingerprint": "c544c24e08f978fbc8b961eba9649b71e1fc6b7e5b5369f74a1aaaab60f12c1c"
+      "publishedAt": "2026-11-11T20:47:07Z",
+      "metadataFingerprint": "76fd8e6c899353e5b472f2910b6f0e6c8f464adb839632b37c62b28b62f8a640"
     },
     {
       "id": "Vg8jTqJpCLk",
@@ -2792,20 +2792,20 @@
       "metadataFingerprint": "4785691bbf620a1a23ce710097d0c5471507066cd1d804e80e94fef4efd7a15e"
     },
     {
-      "id": "JsoqgXgkPic",
+      "id": "6i7k8PtoEcY",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Did You Know That The Bible Teaches 3 Different Kinds Of Baptism?",
-      "originalTitle": "Did You Know That The Bible Teaches 3 Different Kinds Of Baptism?",
+      "title": "Do You Have To Love Jesus To Be Saved?",
+      "originalTitle": "Do You Have To Love Jesus To Be Saved?",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 102,
+      "durationSeconds": 168,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-26T20:04:03Z",
-      "metadataFingerprint": "a1fa3c258daaa7e96ab362d165f36d4e3fc8a7b8da6bc4142e0a4958d9244e8b"
+      "publishedAt": "2026-11-07T16:59:24Z",
+      "metadataFingerprint": "c029ecc6baa3cfe02605979c9eff2fb8bd3c169b89e3e209a4c0276f37f6203a"
     },
     {
       "id": "jXJeG_F2w5E",
@@ -2824,20 +2824,20 @@
       "metadataFingerprint": "eaf11c1ca081b49a87dcc043872a5d1f2ed6e61e049c6af121d1a21f1094e3cf"
     },
     {
-      "id": "V12Z2-lzTE0",
+      "id": "JsoqgXgkPic",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "What’s Taco’s Favorite Book Of The Bible And Why?",
-      "originalTitle": "What’s Taco’s Favorite Book Of The Bible And Why?",
+      "title": "Did You Know That The Bible Teaches 3 Different Kinds Of Baptism?",
+      "originalTitle": "Did You Know That The Bible Teaches 3 Different Kinds Of Baptism?",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 100,
+      "durationSeconds": 102,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-18T19:01:51Z",
-      "metadataFingerprint": "64c3b0929b9ea2e2ff7653bb30fb40bc6bf5e81c156f429cb43050b9a64a6dea"
+      "publishedAt": "2026-10-26T20:04:03Z",
+      "metadataFingerprint": "a1fa3c258daaa7e96ab362d165f36d4e3fc8a7b8da6bc4142e0a4958d9244e8b"
     },
     {
       "id": "e0IhMWjFHxA",
@@ -2856,20 +2856,20 @@
       "metadataFingerprint": "c1ae9dd72b61a02976a62004f65f6a5d4ebd4d3d0b76df718b9f9c41a2247ed4"
     },
     {
-      "id": "lvjOffisJwE",
+      "id": "V12Z2-lzTE0",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Taco Answers Question About Apostasy In Marriage￼",
-      "originalTitle": "Taco Answers Question About Apostasy In Marriage￼",
+      "title": "What’s Taco’s Favorite Book Of The Bible And Why?",
+      "originalTitle": "What’s Taco’s Favorite Book Of The Bible And Why?",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 149,
+      "durationSeconds": 100,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-14T00:32:00Z",
-      "metadataFingerprint": "aa60d08b7721c0a8aaf577882d019c3bbf82c6e99acf0cb1e50186147bb57e78"
+      "publishedAt": "2026-10-18T19:01:51Z",
+      "metadataFingerprint": "64c3b0929b9ea2e2ff7653bb30fb40bc6bf5e81c156f429cb43050b9a64a6dea"
     },
     {
       "id": "aiR1SiZR_e0",
@@ -2888,20 +2888,20 @@
       "metadataFingerprint": "c54cc0885c13c8feccf1c7eba937a282a5c704f592a16a03b4cfa520e45b1a9f"
     },
     {
-      "id": "ksOM_ODrt-g",
+      "id": "lvjOffisJwE",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Young Earth Or Old Earth? Which Is Correct?",
-      "originalTitle": "Young Earth Or Old Earth? Which Is Correct?",
+      "title": "Taco Answers Question About Apostasy In Marriage￼",
+      "originalTitle": "Taco Answers Question About Apostasy In Marriage￼",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 170,
+      "durationSeconds": 149,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-07T20:41:14Z",
-      "metadataFingerprint": "4f16fee479d0a46479ee2c39cc07d00dd0c9da94369d34528f77aa26fcfe5aa4"
+      "publishedAt": "2026-10-14T00:32:00Z",
+      "metadataFingerprint": "aa60d08b7721c0a8aaf577882d019c3bbf82c6e99acf0cb1e50186147bb57e78"
     },
     {
       "id": "b1vkT7LvfvU",
@@ -2984,20 +2984,20 @@
       "metadataFingerprint": "beba5dc421d8aa872d1f1756e853f38389a604169ad58dcc52d6827cffb31795"
     },
     {
-      "id": "htqc8k4XyNQ",
+      "id": "f7lywBSs7NA",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "The Jehovah’s Witnesses #tacotalks #christian #jw #Jehovahswitnesses #Jehovahswitness",
-      "originalTitle": "The Jehovah’s Witnesses #tacotalks #christian #jw #Jehovahswitnesses #Jehovahswitness",
+      "title": "Why Did God Make Us?",
+      "originalTitle": "Why Did God Make Us?",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 91,
+      "durationSeconds": 172,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-10-02T19:11:35Z",
-      "metadataFingerprint": "64df60ef5322e3502ebe30744ad4938f713026b741dbad30ab3125a883c5dd05"
+      "publishedAt": "2026-09-25T16:37:57Z",
+      "metadataFingerprint": "e5d1ea936b12b1ce519d796753bb8c3f33b1abb007c4a59561e8a7946dec041c"
     },
     {
       "id": "uzDKm990MvQ",
@@ -3016,20 +3016,20 @@
       "metadataFingerprint": "829d2083d047a3af2727748c31e4b772d963defb3ecc49f86415c3063336757c"
     },
     {
-      "id": "9wf5qBK6TgY",
+      "id": "7lY1bFqRwDM",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "The Catholic Interpreter",
-      "originalTitle": "The Catholic Interpreter",
+      "title": "Is The “Marital Act” Only For Procreation?",
+      "originalTitle": "Is The “Marital Act” Only For Procreation?",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 138,
+      "durationSeconds": 159,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-26T18:58:06Z",
-      "metadataFingerprint": "42fa10c717eb6211756c43413916aa84b231c9c2d6ec3844ef3342eec2021678"
+      "publishedAt": "2026-09-24T18:31:37Z",
+      "metadataFingerprint": "854a30cb02e51889998cea449e0a4d54fd0b5b7c762d2b95596c0cfa443c3567"
     },
     {
       "id": "KuIw4bIgCpA",
@@ -3048,20 +3048,20 @@
       "metadataFingerprint": "3afdc3309c2ea4b426e0af630f2fba6ad7e3aabc9d4c7c55d33e09fa3e608d64"
     },
     {
-      "id": "f7lywBSs7NA",
+      "id": "g5d4Qz4j40k",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Why Did God Make Us?",
-      "originalTitle": "Why Did God Make Us?",
+      "title": "Can Christians Have An Open Marriage?",
+      "originalTitle": "Can Christians Have An Open Marriage?",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 172,
+      "durationSeconds": 130,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-25T16:37:57Z",
-      "metadataFingerprint": "e5d1ea936b12b1ce519d796753bb8c3f33b1abb007c4a59561e8a7946dec041c"
+      "publishedAt": "2026-09-23T15:43:38Z",
+      "metadataFingerprint": "7ba398290ae7577fa90060c64c3ab837a77d08551347cef202c47334d704e844"
     },
     {
       "id": "S085krEIjgc",
@@ -3080,20 +3080,20 @@
       "metadataFingerprint": "0459e5a153757a11177b672719896e602adad698535102c9ec6cab761c23f50e"
     },
     {
-      "id": "7lY1bFqRwDM",
+      "id": "zJdCjbtOUq8",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Is The “Marital Act” Only For Procreation?",
-      "originalTitle": "Is The “Marital Act” Only For Procreation?",
+      "title": "Medically Assisted In Death… Is It Biblical?",
+      "originalTitle": "Medically Assisted In Death… Is It Biblical?",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 159,
+      "durationSeconds": 96,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-24T18:31:37Z",
-      "metadataFingerprint": "854a30cb02e51889998cea449e0a4d54fd0b5b7c762d2b95596c0cfa443c3567"
+      "publishedAt": "2026-09-21T15:30:16Z",
+      "metadataFingerprint": "4690f156d7a5395a93665cd4171268cf5cd48284a3db2dc3b50e8af7facaeab3"
     },
     {
       "id": "Dv067EhWdjM",
@@ -3112,20 +3112,20 @@
       "metadataFingerprint": "14017ac6737a9b2f690b45037e97139206a162fff65d455f7d027aa06c4eac67"
     },
     {
-      "id": "g5d4Qz4j40k",
+      "id": "eQbzdYlhB6o",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Can Christians Have An Open Marriage?",
-      "originalTitle": "Can Christians Have An Open Marriage?",
+      "title": "Can Christians Drink Alcohol?",
+      "originalTitle": "Can Christians Drink Alcohol?",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 130,
+      "durationSeconds": 107,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-23T15:43:38Z",
-      "metadataFingerprint": "7ba398290ae7577fa90060c64c3ab837a77d08551347cef202c47334d704e844"
+      "publishedAt": "2026-09-20T15:30:27Z",
+      "metadataFingerprint": "43df80acf8d927226ef3bd01e8451f1e6670edca6e6bd6186466c14b4a60c3d6"
     },
     {
       "id": "PyERVgIujZ4",
@@ -3144,20 +3144,20 @@
       "metadataFingerprint": "2346038b8d31b21bb29bcf74d580f666739c76a5e2472cc23cdc87e11bd9cdc2"
     },
     {
-      "id": "vyuwYRZyWA8",
+      "id": "lhZ9AKpOKtk",
       "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Catholic Confession",
-      "originalTitle": "Catholic Confession",
+      "title": "EVERYBODY Believes In Limited Atonement",
+      "originalTitle": "EVERYBODY Believes In Limited Atonement",
       "speaker": "Taco Talks",
       "channel": "Taco Talks",
       "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 142,
+      "durationSeconds": 109,
       "summary": "A short video published by Taco Talks.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-22T14:30:35Z",
-      "metadataFingerprint": "a5e03214def04c0e5754e8d0d80cc007b3ddfc67ed76db4d107f6982df832793"
+      "publishedAt": "2026-09-19T15:30:17Z",
+      "metadataFingerprint": "f4bc897894ac0000b5b6c543a526be9432388183b97fc7aae293b2fb3da0224a"
     },
     {
       "id": "-hpMRBHM2-g",
@@ -3176,20 +3176,20 @@
       "metadataFingerprint": "b2be233d34d1adab90da3f6b074c4d44ac97fee1045c0eade038aef6b79afec2"
     },
     {
-      "id": "zJdCjbtOUq8",
-      "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Medically Assisted In Death… Is It Biblical?",
-      "originalTitle": "Medically Assisted In Death… Is It Biblical?",
-      "speaker": "Taco Talks",
-      "channel": "Taco Talks",
-      "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 96,
-      "summary": "A short video published by Taco Talks.",
+      "id": "6eryLfx5jYQ",
+      "channelID": "UCpT8WUnhNKduppkbC35BgFA",
+      "title": "Why do the Reformed reject transubstantiation?",
+      "originalTitle": "Why do the Reformed reject transubstantiation?",
+      "speaker": "Core Christianity / individually verified Michael Horton teaching",
+      "channel": "Sola Media",
+      "channelURL": "https://www.youtube.com/channel/UCpT8WUnhNKduppkbC35BgFA",
+      "durationSeconds": 39,
+      "summary": "A short video published by Sola Media.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-21T15:30:16Z",
-      "metadataFingerprint": "4690f156d7a5395a93665cd4171268cf5cd48284a3db2dc3b50e8af7facaeab3"
+      "publishedAt": "2026-11-13T18:00:07Z",
+      "metadataFingerprint": "f6650748c6701554e066d91d764c6aaf8673b7fa8a95d919b0cb4f05d9235101"
     },
     {
       "id": "U0P0Igk_kt8",
@@ -3208,20 +3208,20 @@
       "metadataFingerprint": "173319692ba4c86ea84a40c68f752e9a0d0a9a7237c122c0cbdf47cd340d00db"
     },
     {
-      "id": "eQbzdYlhB6o",
-      "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "Can Christians Drink Alcohol?",
-      "originalTitle": "Can Christians Drink Alcohol?",
-      "speaker": "Taco Talks",
-      "channel": "Taco Talks",
-      "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 107,
-      "summary": "A short video published by Taco Talks.",
+      "id": "Vk0i_t_fkBw",
+      "channelID": "UCpT8WUnhNKduppkbC35BgFA",
+      "title": "The “Evil God of Calvinism” — Debunked",
+      "originalTitle": "The “Evil God of Calvinism” — Debunked",
+      "speaker": "Core Christianity / individually verified Michael Horton teaching",
+      "channel": "Sola Media",
+      "channelURL": "https://www.youtube.com/channel/UCpT8WUnhNKduppkbC35BgFA",
+      "durationSeconds": 102,
+      "summary": "A short video published by Sola Media.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-20T15:30:27Z",
-      "metadataFingerprint": "43df80acf8d927226ef3bd01e8451f1e6670edca6e6bd6186466c14b4a60c3d6"
+      "publishedAt": "2026-11-12T21:12:18Z",
+      "metadataFingerprint": "ef670893d6e0c33814b2684d2d74654765dbece01f8f13f8f4676cf668dff567"
     },
     {
       "id": "B7YQ1pzAAyM",
@@ -3240,20 +3240,20 @@
       "metadataFingerprint": "be05a15cb4d3922bf19703f5e99f19eb0c5edc61c8765edf5b7b2b13ec48cc36"
     },
     {
-      "id": "lhZ9AKpOKtk",
-      "channelID": "UCisU1R_ckyT-y9LQNCPzPRQ",
-      "title": "EVERYBODY Believes In Limited Atonement",
-      "originalTitle": "EVERYBODY Believes In Limited Atonement",
-      "speaker": "Taco Talks",
-      "channel": "Taco Talks",
-      "channelURL": "https://www.youtube.com/channel/UCisU1R_ckyT-y9LQNCPzPRQ",
-      "durationSeconds": 109,
-      "summary": "A short video published by Taco Talks.",
+      "id": "XQRHCZhgNJ8",
+      "channelID": "UCpT8WUnhNKduppkbC35BgFA",
+      "title": "Hell, original sin, Calvinism, and more",
+      "originalTitle": "Hell, original sin, Calvinism, and more",
+      "speaker": "Core Christianity / individually verified Michael Horton teaching",
+      "channel": "Sola Media",
+      "channelURL": "https://www.youtube.com/channel/UCpT8WUnhNKduppkbC35BgFA",
+      "durationSeconds": 152,
+      "summary": "A short video published by Sola Media.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-19T15:30:17Z",
-      "metadataFingerprint": "f4bc897894ac0000b5b6c543a526be9432388183b97fc7aae293b2fb3da0224a"
+      "publishedAt": "2026-11-12T16:15:18Z",
+      "metadataFingerprint": "23c23f316d8ea36803ee8a0d81de95acd1fcdef345430944515c63f255b69004"
     },
     {
       "id": "KCbnsYe0erI",
@@ -3272,102 +3272,6 @@
       "metadataFingerprint": "02a8d3b25dd42155193fe0381522d0fc3da87462768518389ed3d8d8360a6286"
     },
     {
-      "id": "6eryLfx5jYQ",
-      "channelID": "UCpT8WUnhNKduppkbC35BgFA",
-      "title": "Why do the Reformed reject transubstantiation?",
-      "originalTitle": "Why do the Reformed reject transubstantiation?",
-      "speaker": "Core Christianity / individually verified Michael Horton teaching",
-      "channel": "Sola Media",
-      "channelURL": "https://www.youtube.com/channel/UCpT8WUnhNKduppkbC35BgFA",
-      "durationSeconds": 39,
-      "summary": "A short video published by Sola Media.",
-      "topicID": "",
-      "relatedReferences": [],
-      "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-13T18:00:07Z",
-      "metadataFingerprint": "f6650748c6701554e066d91d764c6aaf8673b7fa8a95d919b0cb4f05d9235101"
-    },
-    {
-      "id": "qA3_IbeeCVo",
-      "channelID": "UCnrFlpro0xfYjz6s5Xa8WWw",
-      "title": "Parents, Show God to Your Kids",
-      "originalTitle": "Parents, Show God to Your Kids",
-      "speaker": "Desiring God teachers",
-      "channel": "Desiring God",
-      "channelURL": "https://www.youtube.com/channel/UCnrFlpro0xfYjz6s5Xa8WWw",
-      "durationSeconds": 85,
-      "summary": "A short video published by Desiring God.",
-      "topicID": "",
-      "relatedReferences": [],
-      "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-03-26T11:00:00Z",
-      "metadataFingerprint": "5d2c11a5dfcaacc5180c78ae5e634b18d1ee1486e3c302ceef0b8047ad2411bd"
-    },
-    {
-      "id": "Vk0i_t_fkBw",
-      "channelID": "UCpT8WUnhNKduppkbC35BgFA",
-      "title": "The “Evil God of Calvinism” — Debunked",
-      "originalTitle": "The “Evil God of Calvinism” — Debunked",
-      "speaker": "Core Christianity / individually verified Michael Horton teaching",
-      "channel": "Sola Media",
-      "channelURL": "https://www.youtube.com/channel/UCpT8WUnhNKduppkbC35BgFA",
-      "durationSeconds": 102,
-      "summary": "A short video published by Sola Media.",
-      "topicID": "",
-      "relatedReferences": [],
-      "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-12T21:12:18Z",
-      "metadataFingerprint": "ef670893d6e0c33814b2684d2d74654765dbece01f8f13f8f4676cf668dff567"
-    },
-    {
-      "id": "yZ-ChE3dBS8",
-      "channelID": "UCKr-liguaGWMf3f94eQXsug",
-      "title": "Stuart Knechtle | Does Everything Happen By Accident? | Give Me An Answer",
-      "originalTitle": "Stuart Knechtle | Does Everything Happen By Accident? | Give Me An Answer",
-      "speaker": "Cliffe and Stuart Knechtle",
-      "channel": "Give Me An Answer with Stuart & Cliffe Knechtle",
-      "channelURL": "https://www.youtube.com/channel/UCKr-liguaGWMf3f94eQXsug",
-      "durationSeconds": 60,
-      "summary": "A short video published by Give Me An Answer with Stuart & Cliffe Knechtle.",
-      "topicID": "",
-      "relatedReferences": [],
-      "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-27T18:02:02Z",
-      "metadataFingerprint": "68d139410653447d961cd46e629c935ce0954b2b22485095eca45b279d19e59c"
-    },
-    {
-      "id": "XQRHCZhgNJ8",
-      "channelID": "UCpT8WUnhNKduppkbC35BgFA",
-      "title": "Hell, original sin, Calvinism, and more",
-      "originalTitle": "Hell, original sin, Calvinism, and more",
-      "speaker": "Core Christianity / individually verified Michael Horton teaching",
-      "channel": "Sola Media",
-      "channelURL": "https://www.youtube.com/channel/UCpT8WUnhNKduppkbC35BgFA",
-      "durationSeconds": 152,
-      "summary": "A short video published by Sola Media.",
-      "topicID": "",
-      "relatedReferences": [],
-      "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-11-12T16:15:18Z",
-      "metadataFingerprint": "23c23f316d8ea36803ee8a0d81de95acd1fcdef345430944515c63f255b69004"
-    },
-    {
-      "id": "XKOBGVxJUio",
-      "channelID": "UCKr-liguaGWMf3f94eQXsug",
-      "title": "Stuart Knechtle - Maryland | Can We Write The Bible Better Than God's Apostles? | Give Me An Answer",
-      "originalTitle": "Stuart Knechtle - Maryland | Can We Write The Bible Better Than God's Apostles? | Give Me An Answer",
-      "speaker": "Cliffe and Stuart Knechtle",
-      "channel": "Give Me An Answer with Stuart & Cliffe Knechtle",
-      "channelURL": "https://www.youtube.com/channel/UCKr-liguaGWMf3f94eQXsug",
-      "durationSeconds": 69,
-      "summary": "A short video published by Give Me An Answer with Stuart & Cliffe Knechtle.",
-      "topicID": "",
-      "relatedReferences": [],
-      "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-25T12:00:35Z",
-      "metadataFingerprint": "5fa14f308a7229d7df6a4ac09f717ed1f3bc0b2d81ad7474e2e8d642303631b3"
-    },
-    {
       "id": "_RzXzVhHko4",
       "channelID": "UCpT8WUnhNKduppkbC35BgFA",
       "title": "How do Catholics view the Lord’s Supper?",
@@ -3384,20 +3288,20 @@
       "metadataFingerprint": "1e89bc05236c3749c4fc722fd9c7a19cfd1208efcf3116ed0056c4ee71763335"
     },
     {
-      "id": "0RzvYyIf4b4",
-      "channelID": "UCKr-liguaGWMf3f94eQXsug",
-      "title": "Stuart Knechtle | Student Assumes Randomness | Give Me An Answer",
-      "originalTitle": "Stuart Knechtle | Student Assumes Randomness | Give Me An Answer",
-      "speaker": "Cliffe and Stuart Knechtle",
-      "channel": "Give Me An Answer with Stuart & Cliffe Knechtle",
-      "channelURL": "https://www.youtube.com/channel/UCKr-liguaGWMf3f94eQXsug",
-      "durationSeconds": 103,
-      "summary": "A short video published by Give Me An Answer with Stuart & Cliffe Knechtle.",
+      "id": "qA3_IbeeCVo",
+      "channelID": "UCnrFlpro0xfYjz6s5Xa8WWw",
+      "title": "Parents, Show God to Your Kids",
+      "originalTitle": "Parents, Show God to Your Kids",
+      "speaker": "Desiring God teachers",
+      "channel": "Desiring God",
+      "channelURL": "https://www.youtube.com/channel/UCnrFlpro0xfYjz6s5Xa8WWw",
+      "durationSeconds": 85,
+      "summary": "A short video published by Desiring God.",
       "topicID": "",
       "relatedReferences": [],
       "reviewedOn": "2026-11-15",
-      "publishedAt": "2026-09-24T17:47:41Z",
-      "metadataFingerprint": "883ad4951b3a6584dd024b573bf7dd21637341d2e92dd4feb5cf3a7959ecc51d"
+      "publishedAt": "2026-03-26T11:00:00Z",
+      "metadataFingerprint": "5d2c11a5dfcaacc5180c78ae5e634b18d1ee1486e3c302ceef0b8047ad2411bd"
     },
     {
       "id": "LxRA1zZAymM",
